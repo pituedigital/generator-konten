@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Generator Konten Pituedigital — Blueprint Instagram 30 Hari</title>
+<meta name="description" content="Generator konten gratis dari Pituedigital: isi data dasar sekali, dapatkan 7 prompt siap salin + bonus evaluasi, template 4 pilar, formula Reels, kalender 30 hari, checklist posting, dan tracker metrik.">
+<link rel="canonical" href="https://konten.pituedigital.web.id/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Generator Konten Pituedigital — Blueprint Instagram 30 Hari">
+<meta property="og:description" content="Isi sekali, prompt terisi otomatis. Posting, baca angkanya, ulangi yang menang.">
+<meta property="og:url" content="https://konten.pituedigital.web.id/">
+<meta name="theme-color" content="#173a8f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23173a8f'/%3E%3Cpath d='M18 46V18h14a12 12 0 0 1 0 24h-6v4z' fill='%23fff'/%3E%3Ccircle cx='45' cy='45' r='6' fill='%23f59e0b'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-row">
+    <a class="brand" href="#atas"><span class="brand-mark">P</span><span>Pituedigital <small>Generator Konten</small></span></a>
+    <span class="save-state" id="saveState"><span class="dot"></span>Tersimpan otomatis di browser ini</span>
+  </div>
+  <nav class="wrap nav" aria-label="Bagian blueprint">
+    <a href="#input">Input dasar</a><a href="#prompt">7 Prompt + Bonus</a><a href="#pilar">4 Pilar</a>
+    <a href="#formula">Formula Reels</a><a href="#kalender">Kalender 30 Hari</a>
+    <a href="#cek-posting">Cek sebelum posting</a><a href="#tracker">Tracker metrik</a>
+  </nav>
+</header>
+
+<section class="hero" id="atas">
+  <div class="wrap">
+    <p class="eyebrow">Blueprint Instagram 30 Hari</p>
+    <h1>Isi sekali. Prompt jadi. Posting, baca angka, ulangi yang menang.</h1>
+    <p class="hero-sub">Satu alat kerja untuk 30 hari ke depan: isi data dasar sekali, salin promptnya ke AI favoritmu, posting, lalu baca angkanya dan ulangi yang menang.</p>
+    <ol class="flow" id="flow"></ol>
+    <p class="loop-note">↺ Loop-nya: hasil Evaluasi kembali ke Hook &amp; Ide — konten pemenang dibuat variasinya, bukan mulai dari nol lagi.</p>
+    <div class="progress-row">
+      <div class="bar bar-light" role="progressbar" aria-label="Progress kalender 30 hari" aria-valuemin="0" aria-valuemax="100" id="heroBarWrap"><div class="bar-fill amber" id="heroBar"></div></div>
+      <span id="heroProgress"></span>
+    </div>
+  </div>
+</section>
+
+<main class="wrap">
+  <section id="input" class="section">
+    <div class="sec-head"><span class="sec-no">01</span><div><h2>Input dasar</h2><p>Isi sekali di sini — semua prompt di bawah otomatis terisi mengikuti isianmu.</p></div></div>
+    <div class="card">
+      <div class="grid2">
+        <label>Niche<input id="f-niche" placeholder="cth: tutorial AI untuk kreator pemula"></label>
+        <label>Target penonton<input id="f-target" placeholder="cth: kreator yang ingin bikin konten lebih cepat"></label>
+        <label class="span2">Bio saat ini<textarea id="f-bio" rows="2" placeholder="Tempel bio Instagram kamu yang sekarang, apa adanya"></textarea></label>
+        <label>Masalah utama penonton<input id="f-masalah" placeholder="cth: bingung mulai dan kehabisan ide"></label>
+        <label>Gaya bahasa<input id="f-gaya" placeholder="cth: santai, jelas, tanpa basa-basi"></label>
+        <label class="span2">Bukti / pengalaman / contoh nyata yang dimiliki<textarea id="f-bukti" rows="2" placeholder="cth: 2 tahun bikin konten untuk brand lokal, pernah 1 Reels tembus 200 ribu views"></textarea></label>
+        <div>
+          <span class="label-text">Frekuensi posting per minggu</span>
+          <div class="seg" id="freqSeg" role="group" aria-label="Frekuensi posting per minggu">
+            <button type="button" data-freq="3">3× / minggu</button>
+            <button type="button" data-freq="5">5× / minggu</button>
+            <button type="button" data-freq="7">7× / minggu</button>
+          </div>
+        </div>
+        <p class="hint align-end">Kolom yang masih kosong akan tampil sebagai [niche], [target], dan seterusnya di dalam prompt. Data hanya tersimpan di browser perangkat ini, tidak dikirim ke server.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="prompt" class="section">
+    <div class="sec-head"><span class="sec-no">02</span><div><h2>Tujuh prompt siap salin + bonus evaluasi</h2><p>Jalankan berurutan: hasil tiap prompt jadi bahan prompt berikutnya. Salin, tempel ke AI, lalu centang hasil yang sudah kamu pilih/simpan.</p></div></div>
+    <div class="grid2" id="promptGrid"></div>
+  </section>
+
+  <section id="pilar" class="section">
+    <div class="sec-head"><span class="sec-no">03</span><div><h2>Template 4 pilar</h2><p>Titik awal kalau hasil Prompt 2 belum jadi. Ganti isinya sesuai niche-mu, strukturnya tetap.</p></div></div>
+    <div class="grid2" id="pilarGrid"></div>
+  </section>
+
+  <section id="formula" class="section">
+    <div class="sec-head"><span class="sec-no">04</span><div><h2>Formula Reels 15–30 detik</h2><p>Struktur tiap video. Porsi terbesar untuk isi, bukan pembuka.</p></div></div>
+    <div class="card">
+      <div class="formula-bar" id="formulaBar" aria-hidden="true"></div>
+      <ol class="formula-list" id="formulaList"></ol>
+      <p class="callout">Ucapkan topiknya <em>dan</em> tampilkan sebagai teks di layar, subtitle selalu ada, dan buat akhir video menyambung ke awal supaya enak ditonton ulang.</p>
+    </div>
+  </section>
+
+  <section id="kalender" class="section">
+    <div class="sec-head"><span class="sec-no">05</span><div><h2>Kalender 30 hari</h2><p>Centang tiap selesai. Urutannya sengaja: fondasi dulu, kejar sends, ulangi pemenang, baru skala.</p></div></div>
+    <div class="card progress-card">
+      <div class="progress-head"><p id="calText"></p><p class="progress-pct" id="calPct"></p></div>
+      <div class="bar" role="progressbar" aria-label="Progress checklist 30 hari" aria-valuemin="0" aria-valuemax="100" id="calBarWrap"><div class="bar-fill" id="calBar"></div></div>
+      <p class="done-note" id="calDone" hidden>30 hari tuntas. Sekarang susun 30 hari berikutnya dari data tracker di bawah.</p>
+    </div>
+    <div class="grid2" id="calGrid"></div>
+  </section>
+
+  <section id="cek-posting" class="section">
+    <div class="sec-head"><span class="sec-no">06</span><div><h2>Checklist sebelum posting</h2><p>Jalankan tiap mau pencet tombol share. Reset setelah posting, pakai lagi untuk berikutnya.</p></div></div>
+    <div class="card">
+      <div class="grid2 tight" id="prepostGrid"></div>
+      <div class="card-foot">
+        <p class="bold" id="prepostText"></p>
+        <button type="button" class="btn ghost" id="prepostReset">↺ Reset checklist</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="tracker" class="section">
+    <div class="sec-head"><span class="sec-no">07</span><div><h2>Tracker metrik</h2><p>Catat tiap postingan setelah minimal 24 jam. Rasio per reach dihitung otomatis — itu yang dibandingkan, bukan angka mentah.</p></div></div>
+    <div class="card">
+      <h3>Tambah postingan</h3>
+      <div class="tracker-form">
+        <label>Tanggal<input type="date" id="t-tanggal"></label>
+        <label class="span2">Judul / hook<input id="t-judul" placeholder="cth: 3 prompt AI buat caption"></label>
+        <label>Pilar<select id="t-pilar"></select></label>
+        <label>Reach<input type="number" min="0" inputmode="decimal" id="t-reach" placeholder="0"></label>
+        <label>Likes<input type="number" min="0" inputmode="decimal" id="t-likes" placeholder="0"></label>
+        <label>Sends<input type="number" min="0" inputmode="decimal" id="t-sends" placeholder="0"></label>
+        <label>Saves<input type="number" min="0" inputmode="decimal" id="t-saves" placeholder="0"></label>
+        <label>Rata-rata watch time (detik)<input type="number" min="0" inputmode="decimal" id="t-watch" placeholder="0"></label>
+        <label>Durasi video (detik)<input type="number" min="0" inputmode="decimal" id="t-durasi" placeholder="0"></label>
+        <div class="align-end span2"><button type="button" class="btn primary full" id="trackerAdd">+ Tambah ke tracker</button></div>
+      </div>
+      <p class="warn-box" id="trackerError" hidden></p>
+    </div>
+    <div id="trackerTable"></div>
+    <p class="hint">Ambang label (patokan awal, sesuaikan dengan datamu): <strong>Skala</strong> jika sends/reach ≥ 1% dan rasio watch time ≥ 50% · <strong>Perbaiki hook</strong> jika rasio watch time &lt; 35% · <strong>Perbaiki alasan share</strong> jika watch time ≥ 50% tapi sends/reach &lt; 0,5%.</p>
+    <div class="rules">
+      <h3>↺ Aturan keputusan</h3>
+      <ul>
+        <li>Konten dengan sends/reach dan watch time tertinggi dibuat 3 variasi (hook berbeda, isi sama).</li>
+        <li>Hook yang gagal 2 kali dihentikan — jangan diutak-atik terus.</li>
+        <li>Uji 1 perubahan dalam satu waktu, supaya jelas apa yang berpengaruh.</li>
+        <li>Nilai setelah minimal 24 jam, dan bandingkan per reach — bukan angka mentah.</li>
+      </ul>
+      <p>Sudah ada beberapa baris di tracker? Data tracker otomatis masuk ke <a href="#prompt">Prompt 8 (Evaluasi)</a> di atas — tinggal salin untuk rekomendasi variasi berikutnya.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <p><strong>Pituedigital</strong> — Generator Konten · Blueprint Instagram 30 Hari</p>
+    <p><a href="https://video.pituedigital.web.id/">Pituedigital Video</a> · Data isianmu tersimpan lokal di browser ini.</p>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
